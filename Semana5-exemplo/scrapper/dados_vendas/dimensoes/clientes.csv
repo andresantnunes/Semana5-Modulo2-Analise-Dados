@@ -1,0 +1,51 @@
+id_cliente,nome_cliente,documento,tipo_cliente,email
+1,Sra. Sara Silveira,406.928.571-76,Pessoa Física,eduardo14@example.org
+2,da Mota - EI,81.932.576/0001-99,Pessoa Jurídica,fernandesana-luiza@example.com
+3,Farias Fogaça S.A.,32.851.697/0001-09,Pessoa Jurídica,bella58@example.com
+4,Moraes Correia S/A,54.672.981/0001-42,Pessoa Jurídica,lucas-gabrielbrito@example.com
+5,Moraes Fonseca S/A,94.253.810/0001-01,Pessoa Jurídica,ndas-neves@example.net
+6,Marina Gonçalves,506.398.742-74,Pessoa Física,lorenasilveira@example.net
+7,Maria Eduarda Mendes,950.683.417-20,Pessoa Física,leandroda-mata@example.org
+8,Theo da Mota,618.425.039-60,Pessoa Física,camargothomas@example.org
+9,Rodrigues - ME,79.641.085/0001-47,Pessoa Jurídica,marianemarques@example.org
+10,Helena Sampaio,267.541.938-91,Pessoa Física,pvargas@example.net
+11,Fonseca,51.389.702/0001-40,Pessoa Jurídica,aaraujo@example.com
+12,Marques,74.609.358/0001-52,Pessoa Jurídica,casa-grandeisabela@example.net
+13,Rocha,43.592.178/0001-81,Pessoa Jurídica,balbuquerque@example.net
+14,Leão Ltda.,70.398.254/0001-95,Pessoa Jurídica,icarvalho@example.net
+15,Sr. João Vitor Borges,548.603.712-08,Pessoa Física,kpimenta@example.com
+16,João Gabriel Gonçalves,728.154.369-73,Pessoa Física,randrade@example.com
+17,Dra. Lunna Caldeira,638.945.127-09,Pessoa Física,ecosta@example.org
+18,Sophie Cavalcante,518.460.379-48,Pessoa Física,mmarques@example.org
+19,Azevedo Andrade Ltda.,40.632.517/0001-18,Pessoa Jurídica,maria-eduarda66@example.org
+20,Rebeca Nascimento,930.156.782-21,Pessoa Física,henry84@example.org
+21,Peixoto S/A,54.896.210/0001-39,Pessoa Jurídica,lorenzo10@example.net
+22,Luana Peixoto,753.480.962-29,Pessoa Física,qcavalcanti@example.org
+23,Benjamin Castro,196.382.450-42,Pessoa Física,vsilveira@example.com
+24,Costa,16.247.539/0001-80,Pessoa Jurídica,caleb20@example.org
+25,Cunha,27.158.346/0001-79,Pessoa Jurídica,leaobarbara@example.com
+26,Peixoto,38.461.509/0001-04,Pessoa Jurídica,maria31@example.net
+27,Milena Câmara,371.589.462-82,Pessoa Física,rsampaio@example.org
+28,Castro S/A,47.209.853/0001-00,Pessoa Jurídica,melinaramos@example.com
+29,Pires Vasconcelos - ME,50.469.837/0001-52,Pessoa Jurídica,das-nevesluana@example.net
+30,Albuquerque,82.941.376/0001-65,Pessoa Jurídica,sofiavargas@example.com
+31,da Mota Aragão - EI,61.894.253/0001-40,Pessoa Jurídica,lcaldeira@example.org
+32,Enzo Jesus,230.146.958-15,Pessoa Física,isabelmacedo@example.org
+33,Ana Luiza Melo,978.103.642-78,Pessoa Física,vmarques@example.com
+34,Campos,49.203.178/0001-29,Pessoa Jurídica,kevin22@example.org
+35,Juliana Santos,681.452.907-67,Pessoa Física,sabrinaporto@example.com
+36,Peixoto,69.381.540/0001-69,Pessoa Jurídica,franciscocastro@example.com
+37,Gomes - ME,69.048.137/0001-12,Pessoa Jurídica,fariasdavi-luiz@example.org
+38,Câmara da Cunha - ME,82.539.460/0001-57,Pessoa Jurídica,rezendecatarina@example.com
+39,Yan Garcia,423.658.190-60,Pessoa Física,matheus63@example.net
+40,Luiz Felipe da Mata,204.913.785-05,Pessoa Física,julianada-mota@example.org
+41,Lopes,30.182.496/0001-22,Pessoa Jurídica,calebearagao@example.com
+42,Hellena Leão,279.058.461-30,Pessoa Física,icaldeira@example.com
+43,Ana Luiza Fonseca,981.374.026-40,Pessoa Física,sarahcastro@example.net
+44,Alves - EI,85.109.432/0001-98,Pessoa Jurídica,caroline02@example.com
+45,Sampaio Rezende S/A,74.098.126/0001-87,Pessoa Jurídica,maria-flor28@example.net
+46,Davi Novais,935.104.726-16,Pessoa Física,joao-vitorbrito@example.net
+47,Davi Freitas,941.825.306-24,Pessoa Física,novaishellena@example.com
+48,Campos,75.940.138/0001-70,Pessoa Jurídica,nmontenegro@example.net
+49,Maria Laura Gonçalves,372.918.564-00,Pessoa Física,freitaskamilly@example.net
+50,Leão,35.082.649/0001-83,Pessoa Jurídica,aliciada-mota@example.org

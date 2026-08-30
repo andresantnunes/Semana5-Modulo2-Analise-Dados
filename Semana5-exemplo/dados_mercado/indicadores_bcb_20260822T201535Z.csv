@@ -1,0 +1,4 @@
+indicador,codigo_serie,data_referencia,valor,coletado_em
+selic_diaria,11,21/08/2026,0.05166,2026-08-22T20:15:34.838242+00:00
+ipca_mensal,433,01/07/2026,0.07,2026-08-22T20:15:35.206920+00:00
+dolar_ptax_venda,1,21/08/2026,5.1625,2026-08-22T20:15:35.544024+00:00

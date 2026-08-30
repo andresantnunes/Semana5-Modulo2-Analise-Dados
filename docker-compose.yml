@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: mercado_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${PGUSER:-postgres}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-postgres}
+      POSTGRES_DB: ${PGDATABASE:-acoes_dw}
+    ports:
+      # host 5433 -> evita conflito com um PostgreSQL nativo já rodando na 5432
+      - "${PGPORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-postgres} -d ${PGDATABASE:-acoes_dw}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:

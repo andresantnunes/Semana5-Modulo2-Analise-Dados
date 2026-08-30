@@ -1,0 +1,4 @@
+par,nome,compra,venda,variacao_pct,tendencia,atualizado_em,coletado_em
+USD/BRL,Dólar Americano/Real Brasileiro,5.1497,5.1506,0.048568,Estável,2026-08-26 17:58:04,2026-08-26T21:00:28.382230+00:00
+EUR/BRL,Euro/Real Brasileiro,5.9952,6.0096,-0.221355,Queda,2026-08-26 17:50:25,2026-08-26T21:00:28.382230+00:00
+BTC/BRL,Bitcoin/Real Brasileiro,405170.0,405171.0,0.307,Alta,2026-08-26 17:58:04,2026-08-26T21:00:28.382230+00:00
